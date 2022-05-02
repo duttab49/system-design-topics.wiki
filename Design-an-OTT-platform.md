@@ -27,3 +27,18 @@ Support the basic use cases for an OTT platform.
                                             = 400 GB
  This 400 GB data can be stored easily in a relation database without sharding.
 - But the movie file, trailer file or thumbnail needs to be stored in BLOB storage like AWS s3, HDFS etc.
+- Read/write ratio.
+- Query per second.
+
+## Design goal
+
+## API
+How does outside world access netflix ?
+
+Perform following use cases using the API 
+1. Sign in/ sign up
+1. Search based on genre, caste or movie file name
+1. Given a movie icon play or resume
+1. Display list of movies.
+
+## Final design
