@@ -49,4 +49,5 @@ Perform following use cases using the API
 
 ## Final design
 
-![image](https://user-images.githubusercontent.com/61991580/166414678-17f5aa08-2f1a-4f63-972e-b28114fc4b6f.png)
+![image](https://user-images.githubusercontent.com/61991580/166415082-cc35d8e4-9342-49ca-b49e-721356a8a321.png)
+
