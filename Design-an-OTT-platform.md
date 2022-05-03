@@ -54,12 +54,28 @@ Perform following use cases using the API
 
 **Search use case**
 
-Since the search is based on movie name, genre or the cast, text search is useful here. 
+- Since the search is based on movie name, genre or the cast, text search is useful here. 
 For bigger string, elastic search is required where bigger string is broken into smaller words. Example of elastic search is email or chat message search.
+
+- To search list of movies based some text, search is made across different tables and display the results. 
+Now when user select a movie icon and select play, if the movie file is located in different geographic location than the user, then loading the few GB movie file, would take long time and end user experience would be bad.
+
+- Movie file is broken into chunks and store into the BLOB storage. To address the latency issue, movie file chunks are transferred to user nearest CDN location and CDN path(URL) is returned. The CDN URL is stored along with original location in movie_path table.
+When user select the movie icon, a specific chunk file is loaded using the CDN URL retrieved from movie_path table. AKMAI, Cloud front, Cloud flare etc. are Content Delivery Network providers.
+- CDN is used for static large files.
+ 
 
 **Schema Definitions**
 
 
 ![image](https://user-images.githubusercontent.com/61991580/166418938-b286b348-db76-4f47-b0bb-3f6eac5fb76c.png)
 
+
+**Sparse and dense distribution of movie file chunks** 
+
+- Sparse distribution uses smaller chunks.
+
+![image](https://user-images.githubusercontent.com/61991580/166421172-7bdd2135-a645-401f-9794-e4c7faea6fb8.png)
+
+- Metadata of movie file read is synchronous operation but movie file read itself is asynchronous operation.
 
