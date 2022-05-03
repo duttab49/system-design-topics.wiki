@@ -31,12 +31,13 @@ Support the basic use cases for an OTT platform.
 - Query per second.
 
 ## Design goal
-- Availability
+- Availability - determines if the site is available
 - Consistency 
 - Latency
 
 Availability is more important than consistency. CAP Theorem.
-Latency is also very important design goal for the OTT platform. What 
+Latency is also very important design goal for the OTT platform. 
+What would happen to latency if a very large file needs to be loaded ?
 
 ## API
 How does outside world access Netflix ?
@@ -51,3 +52,7 @@ Perform following use cases using the API
 
 ![image](https://user-images.githubusercontent.com/61991580/166415082-cc35d8e4-9342-49ca-b49e-721356a8a321.png)
 
+**Search use case **
+
+Since the search is based on movie name, genre or the cast, text search is useful here. 
+For bigger string, elastic search is required where bigger string is broken into smaller words. Example of elastic search is email or chat message search.
