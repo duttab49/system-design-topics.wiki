@@ -31,9 +31,15 @@ Support the basic use cases for an OTT platform.
 - Query per second.
 
 ## Design goal
+- Availability
+- Consistency 
+- Latency
+
+Availability is more important than consistency. CAP Theorem.
+Latency is also very important design goal for the OTT platform. What 
 
 ## API
-How does outside world access netflix ?
+How does outside world access Netflix ?
 
 Perform following use cases using the API 
 1. Sign in/ sign up
