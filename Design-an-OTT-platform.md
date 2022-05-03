@@ -52,7 +52,14 @@ Perform following use cases using the API
 
 ![image](https://user-images.githubusercontent.com/61991580/166415082-cc35d8e4-9342-49ca-b49e-721356a8a321.png)
 
-**Search use case **
+**Search use case**
 
 Since the search is based on movie name, genre or the cast, text search is useful here. 
 For bigger string, elastic search is required where bigger string is broken into smaller words. Example of elastic search is email or chat message search.
+
+**Schema Definitions**
+
+
+![image](https://user-images.githubusercontent.com/61991580/166418938-b286b348-db76-4f47-b0bb-3f6eac5fb76c.png)
+
+
