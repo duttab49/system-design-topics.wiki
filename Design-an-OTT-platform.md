@@ -48,3 +48,5 @@ Perform following use cases using the API
 1. Display list of movies.
 
 ## Final design
+
+![image](https://user-images.githubusercontent.com/61991580/166414678-17f5aa08-2f1a-4f63-972e-b28114fc4b6f.png)
